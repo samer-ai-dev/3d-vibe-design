@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Vibe Design"
+  short_description: "Design 3D prints for your printer and filament"
+  default_prompt: "Use $3d-vibe-design to design a printable part for my printer and filament."
