@@ -1,0 +1,13 @@
+printer: Flashforge Adventurer 5X
+slicer: Flash Studio Desktop
+build_volume_mm: [220, 220, 220]
+default_nozzle_mm: 0.4
+optional_nozzles_mm: [0.25, 0.6, 0.8]
+max_bed_temperature_c: 110
+max_nozzle_temperature_c: 300
+build_plate: PEI flexible steel sheet
+multicolor_feed_positions: 4
+units: mm
+notes:
+  - Verify actual nozzle, installed firmware, filament, and Flash Studio profile before printing.
+  - These are hardware limits, not recommended print temperatures or speeds.

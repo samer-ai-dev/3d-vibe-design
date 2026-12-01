@@ -1,0 +1,4 @@
+interface:
+  display_name: "AD5X Print Designer"
+  short_description: "Design printable parts for AD5X and Flash Studio"
+  default_prompt: "Use $ad5x-print-designer to design and validate a printable part for my AD5X using Flash Studio Desktop."

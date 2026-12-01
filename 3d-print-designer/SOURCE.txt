@@ -1,0 +1,4 @@
+Upstream: https://github.com/wilsonwaters/3d-printing
+Commit: f5e18a16031f5a11b20f7753574ff48494891587
+Installed: 2026-10-19
+License: MIT (see LICENSE)
