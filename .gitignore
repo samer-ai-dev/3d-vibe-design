@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated print files
+*.stl
+*.3mf
+
+# macOS
+.DS_Store

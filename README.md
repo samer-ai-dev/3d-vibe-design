@@ -4,11 +4,17 @@
 
 ## Install
 
-Place the `3d-vibe-design` and `3d-print-designer` directories side by side in `~/.agents/skills/`. The second directory contains the modeling and validation tools. If you previously installed AD5X Print Designer, move its old `ad5x-print-designer` skill folder out of the skills directory after installing the replacement. You can keep its Python environment.
+Clone the repo and copy both skill directories into your skills folder. `3d-vibe-design` is the skill you call, and `3d-print-designer` holds the modeling and validation tools it relies on, so they must sit side by side.
+
+```sh
+git clone https://github.com/samer-ai-dev/3d-vibe-design.git
+mkdir -p ~/.agents/skills
+cp -R 3d-vibe-design/3d-vibe-design 3d-vibe-design/3d-print-designer ~/.agents/skills/
+```
 
 Install OpenSCAD and a slicer that supports your printer. For the Flashforge Adventurer 5X (AD5X), use Flash Studio Desktop.
 
-For mesh checks, you can reuse an existing Python environment with the packages below, including one from a previous installation. To create the preferred environment on macOS or Linux, run
+For mesh checks, create a Python environment with the packages below. On macOS or Linux, run
 
 ```sh
 python3 -m venv ~/.local/share/3d-vibe-design/venv
